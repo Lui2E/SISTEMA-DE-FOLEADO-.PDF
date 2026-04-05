@@ -1,0 +1,2 @@
+pymupdf
+num2words
